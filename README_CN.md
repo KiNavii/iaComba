@@ -58,6 +58,6 @@ pip install opencv-python mediapipe matplotlib numpy
 
 在运行过程中，程序会在视频帧上实时显示跳绳计数和中心点位置。完成后，可以在输出视频中查看跳绳过程的可视化效果。
 
-## 感谢
+## 感谢 hola
 
 * [pushup_counter](https://github.com/hacklavya/pushup_counter)
